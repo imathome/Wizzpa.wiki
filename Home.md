@@ -4,7 +4,7 @@ Wizzpa is a communications architecture to bridge mobile devices and other servi
 
 # Wizzpa Availabilty
 
-- Wizzpa is available at this moment for iOS and MacOSX (MacOSX is undergoing testing).
+- Wizzpa is available at this moment for iOS and MacOSX.
 - We are looking for people to help port the service to Android and Windows Phone - If you are interested, please get in touch.
 
 # Usage
