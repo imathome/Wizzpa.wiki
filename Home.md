@@ -11,7 +11,7 @@ Wizzpa is a communications architecture to bridge mobile devices and other servi
 
 Wizzpa can be used with any application to enable cross-application communications. It does this through the creation of a secure transit pipe to a well-defined endpoint. These endpoints (defined in the wizzpaservers.plist file) are geo-dns located services that connect to a larger infrastructure.
 
-Wizzpa communicates over port 9327 (tcp) to the endpoints. This socket may change at later dates.
+Wizzpa communicates over port 9327 (tcp) to the endpoints. This socket may change at a later date.
 
 # Backend
 
