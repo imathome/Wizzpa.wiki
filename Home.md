@@ -7,4 +7,4 @@ Welcome to the Wizzpa wiki!
 
 # Usage
 
-Wisp can be used with any application to enable cross-application communications. It does this through the creation of a secure transit pipe to a well-defined endpoint. These endpoints (defined in the wizzpaservers.plist file) are geo-dns located services that connect to a larger infrastructure.
+Wizzpa can be used with any application to enable cross-application communications. It does this through the creation of a secure transit pipe to a well-defined endpoint. These endpoints (defined in the wizzpaservers.plist file) are geo-dns located services that connect to a larger infrastructure.
