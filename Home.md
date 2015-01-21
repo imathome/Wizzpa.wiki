@@ -18,3 +18,7 @@ Wizzpa communicates over port 9327 (tcp) to the endpoints. This socket may chang
 The server side socket layer is based upon Python. Utilizing polling (server side), the API enables clients to connect to the service and receive realtime notifications when messages are available. The socket polling interval is 15 seconds although this may be enhanced at a later date.
 
 If the alias is located on the same endpoint to the alias to which the message is intended, the service relays the message immediately without delay.
+
+# Extras
+
+In the build of Wizzpa is the capability to trigger notifications (remote notifications) to the device of the alias registration if offline with a custom package / message etc. No advertising or such is used in this process what-so-ever.
